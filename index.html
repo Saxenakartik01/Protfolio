@@ -1,458 +1,553 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kartik Saxena • Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartik Saxena — Premium Portfolio</title>
 
-  <!-- Fonts & Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-  <!-- External CSS -->
+  <!-- Premium Google Fonts -->
   <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="blob"></div>
-  <div class="blob b2"></div>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-  <!-- NAV -->
-  <header class="nav">
-    <div class="wrap">
-      <div class="bar">
-        <div class="brand">
-          <i class="fa-solid fa-bolt"></i>
-          <div>
-            <div class="t">Kartik </div>
-            <!-- <div style="font-size:12px; color:var(--muted)">Web Developer • CSE</div> -->
-          </div>
-        </div>
-        <nav class="desk">
-          <ul>
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#resume">Resume</a></li>
-          </ul>
-        </nav>
-        <div class="right">
-          <button class="btn-ghost" id="themeToggle" title="Toggle theme"><i class="fa-solid fa-circle-half-stroke"></i></button>
-          <button class="hamb" id="hamb"><i class="fa-solid fa-bars"></i></button>
-        </div>
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR WRAPPER -->
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-blur"></div>
+
+  <!-- AMBIENT LAYER EFFECTS -->
+  <div id="ambient-grid"></div>
+  <div id="mouse-glow-aura"></div>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="loader-content">
+      <h1 class="loader-title">KARTIK SAXENA</h1>
+      <div class="loader-bar-container">
+        <div class="loader-bar" id="loader-bar"></div>
       </div>
-      <div class="mob" id="mobMenu" style="display:none">
-        <a href="#home" class="m">Home</a>
-        <a href="#projects" class="m">Projects</a>
-        <a href="#skills" class="m">Skills</a>
-        <a href="#about" class="m">About</a>
-        <a href="#resume" class="m">Resume</a>
-      </div>
+      <p class="loader-status" id="loader-status">Initializing AI Engine...</p>
     </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="scroll-progress"></div>
+
+  <!-- STICKY GLASS NAVBAR -->
+  <header id="navbar">
+    <a href="#" class="nav-logo interactive-hover">KS.</a>
+    <nav class="nav-links">
+      <a href="#about" class="interactive-hover">About</a>
+      <a href="#skills" class="interactive-hover">Skills</a>
+      <a href="#projects" class="interactive-hover">Projects</a>
+      <a href="#achievements" class="interactive-hover">Achievements</a>
+      <a href="#contact" class="interactive-hover">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta interactive-hover">Hire Me</a>
   </header>
 
-  <main>
-    <!-- HOME -->
-    <section id="home">
-      <div class="wrap">
-        <div class="hero">
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-info reveal">
+      <div class="badge">
+        <div class="badge-dot"></div>
+        Ready to build next-gen apps
+      </div>
+      <h1 class="hero-title">Hey, I'm <br><span>Kartik Saxena</span></h1>
+
+      <div class="typewriter-container">
+        <span id="typewriter"></span>
+      </div>
+
+      <p class="hero-desc">
+        An Indian-based Computer Science student carving out futuristic, highly interactive, and premium AI-powered
+        applications. Let's engineer digital marvels together.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary interactive-hover">Get In Touch <i data-lucide="arrow-right"></i></a>
+        <!-- Resume Download Button configured correctly -->
+        <a href="https://drive.google.com/file/d/1OH-vzAnnBgsFIrjGuHG5tdBV0flRS6nt/view?usp=drive_link"
+          class="btn btn-secondary interactive-hover">Download CV <i data-lucide="download"></i></a>
+      </div>
+
+     <div class="hero-socials">
+    <a href="https://github.com/Saxenakartik01" target="_blank" class="social-link interactive-hover">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/kartik-saxena-05a662340" target="_blank" class="social-link interactive-hover">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://www.instagram.com/awakard_its_" target="_blank" class="social-link interactive-hover">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+</div>
+    </div>
+
+    <!-- 3D Profile Frame Module -->
+    <div class="hero-visual reveal">
+      <div class="avatar-container">
+        <div class="avatar-glow"></div>
+        <div class="avatar-frame tilt-card interactive-hover">
+
+          <div class="avatar-core">
+            <!-- Simulated modern dynamic visual -->
+            <img src="self.jpeg" alt="Kartik Saxena" class="profile-img">
+            <div class="neural-node" style="top: 20%; left: 30%; width: 10px; height: 10px;"></div>
+            <div class="neural-node"
+              style="top: 70%; left: 80%; width: 14px; height: 14px; background: var(--primary);"></div>
+            <div class="neural-node" style="top: 50%; left: 15%; width: 8px; height: 8px;"></div>
+            <div class="core-text"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="reveal">
+    <div class="sec-header">
+      <div class="badge">About Me</div>
+      <h2 class="sec-title">Leveraging AI to <span>Annihilate Limitations</span></h2>
+      <p class="sec-desc">Computer Science Engineering student seeking pathways to modernize standard web systems into
+        AI-enriched spatial landscapes.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-content">
+        <p>I am currently pursuing my <span class="about-highlight">B.Tech in Computer Science and Engineering</span>.
+          My paradigm revolves around leveraging the peak standards of web development combined with leading AI tools.
+        </p>
+        <p>I build web engines with absolute focus on UX, lighting structures, visual hierarchy, and snappy visual
+          response, making development flows feel effortless.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card tilt-card">
+          <span class="stat-num" data-val="10">0</span><span class="stat-num">+</span>
+          <p class="stat-label">AI Tools mastered</p>
+        </div>
+        <div class="stat-card tilt-card">
+          <span class="stat-num" data-val="5">0</span><span class="stat-num">+</span>
+          <p class="stat-label">Deployments Done</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="reveal">
+    <div class="sec-header">
+      <div class="badge">Expertise</div>
+      <h2 class="sec-title">Engineering <span>Toolbelt</span></h2>
+      <p class="sec-desc">Curating an advanced development framework of languages, libraries, and generative artificial
+        intelligence helpers.</p>
+    </div>
+
+    <div class="skills-container">
+      <!-- Languages -->
+      <div class="skills-category tilt-card">
+        <h3 class="cat-title"><i data-lucide="code-2"></i> Languages</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="80%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">SQL</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="75%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">HTML & CSS</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="95%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Development Tools -->
+      <div class="skills-category tilt-card">
+        <h3 class="cat-title"><i data-lucide="wrench"></i> Development Tools</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">VS Code</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Git & GitHub</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Canva & Gamma</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Tools -->
+      <div class="skills-category tilt-card">
+        <h3 class="cat-title"><i data-lucide="cpu"></i> AI Tools</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">ChatGPT & Gemini</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="95%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">GitHub Copilot / Cursor AI</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">NotebookLM & Claude</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar-container">
+              <div class="skill-bar" data-width="85%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="reveal">
+    <div class="sec-header">
+      <div class="badge">Masterpieces</div>
+      <h2 class="sec-title">Selected <span>Work Projects</span></h2>
+      <p class="sec-desc">A deep dive into platforms featuring high design fidelity, AI configurations, and reliable
+        execution models.</p>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 (Large Card) -->
+      <div class="project-card tilt-card reveal">
+        <div class="project-media">
+          <div class="project-graphic">
+            <i data-lucide="globe"></i>
+            <span class="graphic-meta">Project 01 / ECO-TRACKER</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-techs">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">HTML/CSS</span>
+            <span class="tech-pill">AI Models</span>
+            <span class="tech-pill">Stripe API</span>
+          </div>
+          <h3 class="project-title">Carbon Footprint Eco-Tracker</h3>
+          <p class="project-desc">A premium, modern analytical dashboard built to trace, predict, and optimize
+            ecological footprints of physical corporate environments using sophisticated mapping algorithms.</p>
+          <div class="project-links">
+            <a href="#" class="proj-btn proj-btn-primary interactive-hover"><i data-lucide="external-link"></i> Live
+              Showcase</a>
+            <a href="https://github.com/Saxenakartik01" class="proj-btn proj-btn-primary interactive-hover"><i
+                data-lucide="github"></i> Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card tilt-card reveal">
+        <div class="project-media">
+          <div class="project-graphic">
+            <i data-lucide="home"></i>
+            <span class="graphic-meta">Project 02 / WEB PORTAL</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-techs">
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">CSS Grid</span>
+            <span class="tech-pill">Node.js</span>
+          </div>
+          <h3 class="project-title">Home Service App</h3>
+          <p class="project-desc">Hyper-smooth scheduling gateway bridging service personnel with smart tracking
+            algorithms and integrated messaging frameworks.</p>
+          <div class="project-links">
+            <a href="#" class="proj-btn proj-btn-primary interactive-hover"><i data-lucide="external-link"></i> Live
+              App</a>
+            <a href="https://github.com/Saxenakartik01" class="proj-btn proj-btn-primary interactive-hover"><i
+                data-lucide="github"></i> Source</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card tilt-card reveal">
+        <div class="project-media">
+          <div class="project-graphic">
+            <i data-lucide="leaf"></i>
+            <span class="graphic-meta">Project 03 / AGRI-TECH AI</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-techs">
+            <span class="tech-pill">Python ML</span>
+            <span class="tech-pill">Computer Vision</span>
+            <span class="tech-pill">UI Design</span>
+          </div>
+          <h3 class="project-title">Medileaf AI</h3>
+          <p class="project-desc">High-precision plant disease diagnostic platform incorporating lightweight Vision
+            algorithms to output botanical health analysis reports.</p>
+          <div class="project-links">
+            <a href="#" class="proj-btn proj-btn-primary interactive-hover"><i data-lucide="external-link"></i> Core
+              Model</a>
+            <a href="https://github.com/Saxenakartik01" class="proj-btn proj-btn-primary interactive-hover"><i
+                data-lucide="github"></i> Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card tilt-card reveal">
+        <div class="project-media">
+          <div class="project-graphic">
+            <i data-lucide="message-square"></i>
+            <span class="graphic-meta">Project 04 / CONVERSATIONAL UX</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-techs">
+            <span class="tech-pill">Tailwind CSS</span>
+            <span class="tech-pill">Vanilla JS</span>
+            <span class="tech-pill">API Gateway</span>
+          </div>
+          <h3 class="project-title">Chatbox UI</h3>
+          <p class="project-desc">An interactive, low-latency client-side conversation dashboard engineered to support
+            complex multi-modal prompt models.</p>
+          <div class="project-links">
+            <a href="#" class="proj-btn proj-btn-primary interactive-hover"><i data-lucide="external-link"></i> Live
+              Preview</a>
+            <a href="https://github.com/Saxenakartik01" class="proj-btn proj-btn-primary interactive-hover"><i
+                data-lucide="github"></i> Codebase</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card tilt-card reveal">
+        <div class="project-media">
+          <div class="project-graphic">
+            <i data-lucide="terminal"></i>
+            <span class="graphic-meta">Project 05 / ASSISTANT SYSTEMS</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-techs">
+            <span class="tech-pill">Custom CSS</span>
+            <span class="tech-pill">Web Speech API</span>
+            <span class="tech-pill">Glow FX</span>
+          </div>
+          <h3 class="project-title">JARVIS AI (Frontend/UI)</h3>
+          <p class="project-desc">Futuristic voice-activated interactive telemetry interface using sleek ambient
+            graphics, reactive states, and sensory feedback loops.</p>
+          <div class="project-links">
+            <a href="#" class="proj-btn proj-btn-primary interactive-hover"><i data-lucide="external-link"></i> Demo
+              Node</a>
+            <a href="https://github.com/Saxenakartik01" class="proj-btn proj-btn-primary interactive-hover"><i
+                data-lucide="github"></i> Source</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="reveal">
+    <div class="sec-header" style="margin-left: auto; margin-right: auto; text-align: center;">
+      <div class="badge">Journey</div>
+      <h2 class="sec-title">Academic <span>Genesis</span></h2>
+      <p class="sec-desc">Tracing deep theoretical structures from university foundations to operational applications.
+      </p>
+    </div>
+
+    <div class="edu-wrapper tilt-card">
+      <div class="timeline-item">
+        <div class="edu-year">Graduating 2026</div>
+        <h3 class="edu-degree">B.Tech — Computer Science & Engineering</h3>
+        <p class="edu-inst">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</p>
+        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
+          Acquiring modern database methodologies, visual layout paradigms, structured object theories, and
+          high-performance algorithms.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section id="achievements" class="reveal">
+    <div class="sec-header">
+      <div class="badge">Milestones</div>
+      <h2 class="sec-title">Avenue Of <span>Successes</span></h2>
+      <p class="sec-desc">Recognized points of impact and development achievements gained across collaborative
+        frameworks.</p>
+    </div>
+
+    <div class="achievements-grid">
+      <!-- Ach 1 -->
+      <div class="ach-card tilt-card">
+        <div class="ach-icon"><i data-lucide="trophy"></i></div>
+        <h3 class="ach-title">IBE Bootcamp Qualifier</h3>
+        <p class="ach-desc">Qualified through the competitive Idea Business Entrepreneurship program, creating
+          validation loops for tech scaling models.</p>
+      </div>
+
+      <!-- Ach 2 -->
+      <div class="ach-card tilt-card">
+        <div class="ach-icon"><i data-lucide="users"></i></div>
+        <h3 class="ach-title">EDIP Program Intern</h3>
+        <p class="ach-desc">Delivered structured workshops training 250+ certified teachers on generative AI
+          implementation schemes.</p>
+      </div>
+
+      <!-- Ach 3 -->
+      <div class="ach-card tilt-card">
+        <div class="ach-icon"><i data-lucide="medal"></i></div>
+        <h3 class="ach-title">Ideathon Winner</h3>
+        <p class="ach-desc">Secured the second position (2nd Position) in college-wide Ideathon against advanced design
+          prototypes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="reveal">
+    <div class="sec-header">
+      <div class="badge">Connection</div>
+      <h2 class="sec-title">Ready to <span>Create Wonders?</span></h2>
+      <p class="sec-desc">Submit your message. The pipeline will automatically format a secure mail link ready to
+        interface with your mail provider instantly.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-method">
+          <div class="contact-icon"><i data-lucide="mail"></i></div>
           <div>
-            <span class="tag"><i class="fa-solid fa-sparkles"></i> Hello! I’m</span>
-            <h1>Kartik Saxena</h1>
-            <div class="tag" style="margin:8px 0 10px">
-              <i class="fa-solid fa-code"></i>
-              <span id="typed">Web Developer • B.Tech CSE Student</span>
-            </div>
-            <p>
-              I build beautiful, fast and accessible websites with a focus on delightful UI and clean code.
-              Obsessed with pixels, performance and product thinking. Let’s craft something outstanding.
-            </p>
-            <div class="hero-cta">
-              <a class="btn" href="#projects"><i class="fa-solid fa-rocket"></i> View Projects</a>
-              <a class="btn-ghost" href="#resume"><i class="fa-solid fa-file-lines"></i> Resume</a>
-            </div>
-            <div class="divider"></div>
-            <div style="display:flex; gap:10px; flex-wrap:wrap">
-              <span class="tag"><i class="fa-brands fa-html5" style="color:#ff7a59"></i> HTML</span>
-              <span class="tag"><i class="fa-brands fa-css3-alt" style="color:#4ea1ff"></i> CSS</span>
-              <span class="tag"><i class="fa-brands fa-js" style="color:#ffd166"></i> JavaScript</span>
-              <span class="tag"><i class="fa-brands fa-git-alt" style="color:#ff7a59"></i> Git</span>
-              <span class="tag"><i class="fa-brands fa-github"></i> GitHub</span>
-              <span class="tag"><i class="fa-solid fa-robot" style="color:#6cf6e4"></i> AI Tools</span>
-            </div>
+            <p class="contact-label">Direct Communication</p>
+            <p class="contact-val">kartiksaxena748@gmail.com</p>
           </div>
+        </div>
 
-          <div class="me">
-            <!-- Replace src with your own photo -->
-            <img src="self.jpeg" alt="Kartik Saxena portrait">
-            <div class="glass-note">
-              <div class="pulse"></div>
-              <div style="font-size:14px"><strong>Available for projects</strong> • Front‑end, UI Engineering</div>
-            </div>
+        <div class="contact-method">
+          <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+          <div>
+            <p class="contact-label">Base Location</p>
+            <p class="contact-val">Agra, Uttar Pradesh, India</p>
+          </div>
+        </div>
+
+        <div class="contact-method">
+          <div class="contact-icon"><i data-lucide="phone"></i></div>
+          <div>
+            <p class="contact-label">Mobile Hub</p>
+            <p class="contact-val">74539406XX</p>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- PROJECTS -->
-    <section id="projects">
-      <div class="wrap">
-        <div class="section-title">
-          <h3>Projects</h3>
-          <span class="tag"><i class="fa-solid fa-hammer"></i> Crafted with love</span>
+      <!-- Form configuration handles mailto action transparently and perfectly -->
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label class="form-label">Full Identity</label>
+          <input type="text" id="form-name" class="form-control" placeholder="Your Name " required>
         </div>
 
-        <div class="grid g-3">
-          <!-- Eco-Tracker -->
-          <div class="project-card">
-            <div class="p-badge"><i class="fa-solid fa-leaf"></i> Eco</div>
-            <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1400&auto=format&fit=crop')"></div>
-            <div class="project-body">
-              <h4>Carbon Footprint Eco‑Tracker</h4>
-              <p style="color:var(--muted)">Real‑life emission factors, live graphs, category breakdown, and actionable tips — all in a stunning dashboard.</p>
-              <div class="tags">
-                <span class="tag-sm"><i class="fa-brands fa-html5"></i> HTML</span>
-                <span class="tag-sm"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-                <span class="tag-sm"><i class="fa-brands fa-js"></i> JavaScript</span>
-                <span class="tag-sm"><i class="fa-solid fa-chart-line"></i> Charts</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn-ghost" href="#" onclick="alert('Attach your demo link here!')" title="Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-                <a class="btn-ghost" href="#" onclick="alert('Attach your code repo link here!')" title="Code"><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- ChatBox AI -->
-          <div class="project-card">
-            <div class="p-badge"><i class="fa-solid fa-robot"></i> UI</div>
-            <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1555255707-c07966088b7b?q=80&w=1400&auto=format&fit=crop')"></div>
-            <div class="project-body">
-              <h4>Chat‑Box UI</h4>
-              <p style="color:var(--muted)">Modern chat UI, message streaming feel, prompt presets and keyboard shortcuts. Clean and fast front‑end.</p>
-              <div class="tags">
-                <span class="tag-sm"><i class="fa-brands fa-js"></i> JS</span>
-                <span class="tag-sm"><i class="fa-solid fa-bolt"></i> UI/UX</span>
-                <span class="tag-sm"><i class="fa-solid fa-lock"></i> Auth Ready</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn-ghost" href="#" onclick="alert('Add Chat‑Box AI demo link')" ><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-                <a class="btn-ghost" href="#" onclick="alert('Add repo link')" ><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- TTS -->
-          <div class="project-card">
-            <div class="p-badge"><i class="fa-solid fa-microphone-lines"></i> Voice</div>
-            <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1400&auto=format&fit=crop')"></div>
-            <div class="project-body">
-              <h4>Text‑to‑Speech App</h4>
-              <p style="color:var(--muted)">Clean interface, multiple voices and pitch/rate controls. Instant audio generation with a sleek player.</p>
-              <div class="tags">
-                <span class="tag-sm"><i class="fa-brands fa-html5"></i> HTML5 Audio</span>
-                <span class="tag-sm"><i class="fa-brands fa-js"></i> JS</span>
-                <span class="tag-sm"><i class="fa-solid fa-sliders"></i> Controls</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn-ghost" href="#" onclick="alert('Add TTS demo link')" ><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-                <a class="btn-ghost" href="#" onclick="alert('Add repo link')" ><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Clones -->
-          <div class="project-card">
-            <div class="p-badge"><i class="fa-solid fa-clone"></i> UI</div>
-            <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1400&auto=format&fit=crop')"></div>
-            <div class="project-body">
-              <h4>Frontend & Login Page Design Clones</h4>
-              <p style="color:var(--muted)">Sleek brand‑inspired landing pages and pixel‑perfect login/signup flows with animations and validation.</p>
-              <div class="tags">
-                <span class="tag-sm"><i class="fa-brands fa-css3-alt"></i> CSS Art</span>
-                <span class="tag-sm"><i class="fa-solid fa-wand-magic-sparkles"></i> Animations</span>
-                <span class="tag-sm"><i class="fa-solid fa-mobile-screen"></i> Responsive</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn-ghost" href="#" onclick="alert('Add UI clones demo link')" ><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-                <a class="btn-ghost" href="#" onclick="alert('Add repo link')" ><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Extra card for visual balance -->
-          <div class="project-card">
-            <div class="p-badge"><i class="fa-solid fa-flask"></i> Experiments</div>
-            <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1470165515431-76b937c22606?q=80&w=1400&auto=format&fit=crop')"></div>
-            <div class="project-body">
-              <h4>Micro‑Interactions Lab</h4>
-              <p style="color:var(--muted)">Buttons, loaders, glassmorphism, and 3D hover effects — a playground of delightful UI details.</p>
-              <div class="tags">
-                <span class="tag-sm">CSS</span><span class="tag-sm">GSAP</span><span class="tag-sm">UX</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn-ghost" href="#" onclick="alert('Add demo link')" ><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-                <a class="btn-ghost" href="#" onclick="alert('Add repo link')" ><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="p-badge"><i class="fa-solid fa-shield-heart"></i> Access</div>
-            <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1557804483-ef3ae78eca57?q=80&w=1400&auto=format&fit=crop')"></div>
-            <div class="project-body">
-              <h4>Auth + Accessibility Kit</h4>
-              <p style="color:var(--muted)">Accessible forms, keyboard nav, ARIA labels, and auth UI building blocks for production‑ready apps.</p>
-              <div class="tags">
-                <span class="tag-sm">A11y</span><span class="tag-sm">Forms</span><span class="tag-sm">Components</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn-ghost" href="#" onclick="alert('Add demo link')" ><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
-                <a class="btn-ghost" href="#" onclick="alert('Add repo link')" ><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills">
-      <div class="wrap">
-        <div class="section-title">
-          <h3>Skills</h3>
-          <span class="tag"><i class="fa-solid fa-lightbulb"></i> Always learning</span>
+        <div class="form-group">
+          <label class="form-label">Email Interface</label>
+          <input type="email" id="form-email" class="form-control" placeholder="Gmail.com" required>
         </div>
 
-        <div class="grid g-3">
-          <!-- Skill cards with bg + logo -->
-          <div class="skill-card">
-            <div class="bg" style="background-image:url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop')"></div>
-            <div class="inner">
-              <div class="skill">
-                <i class="fa-solid fa-robot" style="color:#6cf6e4"></i>
-                <div style="flex:1">
-                  <div><strong>AI Tools</strong></div>
-                  <div class="meter"><div class="bar" style="width:80%"></div></div>
-                </div>
-              </div>
-              <div class="skill">
-                <i class="fa-brands fa-python" style="color:#ffd166"></i>
-                <div style="flex:1">
-                  <div><strong>Python (Basics)</strong></div>
-                  <div class="meter"><div class="bar" style="width:60%"></div></div>
-                </div>
-              </div>
-              <div class="skill">
-                <i class="fa-brands fa-html5" style="color:#ff7a59"></i>
-                <div style="flex:1">
-                  <div><strong>HTML</strong></div>
-                  <div class="meter"><div class="bar" style="width:90%"></div></div>
-                </div>
-              </div>
-              <div class="skill">
-                <i class="fa-brands fa-css3-alt" style="color:#7aa2ff"></i>
-                <div style="flex:1">
-                  <div><strong>CSS</strong></div>
-                  <div class="meter"><div class="bar" style="width:85%"></div></div>
-                </div>
-              </div>
-              <div class="skill">
-                <i class="fa-brands fa-square-js" style="color:#ffd166"></i>
-                <div style="flex:1">
-                  <div><strong>JavaScript</strong></div>
-                  <div class="meter"><div class="bar" style="width:75%"></div></div>
-                </div>
-              </div>
-              <div class="skill">
-                <i class="fa-brands fa-git-alt" style="color:#ff7a59"></i>
-                <div style="flex:1">
-                  <div><strong>Git</strong></div>
-                  <div class="meter"><div class="bar" style="width:70%"></div></div>
-                </div>
-              </div>
-              <div class="skill">
-                <i class="fa-brands fa-github"></i>
-                <div style="flex:1">
-                  <div><strong>GitHub</strong></div>
-                  <div class="meter"><div class="bar" style="width:75%"></div></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Mini highlights -->
-          <div class="card">
-            <h4 style="margin:0 0 8px">What I bring</h4>
-            <ul style="margin:0; padding-left:18px; color:var(--muted)">
-              <li>Pixel‑perfect front‑ends with responsive layouts</li>
-              <li>Reusable components and clean architecture</li>
-              <li>Accessibility and performance in focus</li>
-              <li>Design sense: colors, spacing, typography</li>
-            </ul>
-            <div class="divider"></div>
-            <h4 style="margin:0 0 8px">Toolbox</h4>
-            <div style="display:flex; gap:8px; flex-wrap:wrap">
-              <span class="tag-sm">VS Code</span>
-              <span class="tag-sm">chat-Gpt</span>
-              <span class="tag-sm">GEMINI</span>
-              <span class="tag-sm">Canva</span>
-              <span class="tag-sm">LMarena</span>
-              <span class="tag-sm">Perflexity</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h4 style="margin:0 0 8px">Currently exploring</h4>
-            <p style="color:var(--muted)">Animations, micro‑interactions, and AI‑powered UI features. Learning REST APIs and advanced JS patterns.</p>
-            <div class="divider"></div>
-            <h4 style="margin:0 0 8px">Certs & Achievements</h4>
-            <ul style="margin:0; padding-left:18px; color:var(--muted)">
-              <li>Front‑end projects with modern UI systems</li>
-              <li>Hackathon participation and team projects</li>
-              <li>Open‑source contributions on GitHub</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about">
-      <div class="wrap">
-        <div class="section-title">
-          <h3>About</h3>
-          <span class="tag"><i class="fa-solid fa-user"></i> Story</span>
+        <div class="form-group">
+          <label class="form-label">Subject Line</label>
+          <input type="text" id="form-subject" class="form-control" placeholder="Inquiry about project..." required>
         </div>
 
-        <div class="about-grid">
-          <div class="card">
-            <h4 style="margin:0 0 8px">Who I am</h4>
-            <p style="color:var(--muted)">
-              I’m Kartik Saxena — a B.Tech Computer Science student and a web developer focused on crafting elegant, performant
-              interfaces. I love turning ideas into living, breathing websites that people enjoy using.
-            </p>
-            <div class="divider"></div>
-
-            <h4 style="margin:0 0 8px">Education</h4>
-            <p>
-              University: <strong>Dr. A.P.J. Abdul Kalam Technical University (AKTU)</strong> — Lucknow, Uttar Pradesh, India<br/>
-              College: <strong>Eshan College of Engineering</strong>, Farah - Mathura, Uttar Pradesh, India
-            </p>
-            <div class="note">
-              AKTU is a state public technical university headquartered in Lucknow (formerly UPTU). It’s one of India’s large
-              affiliating technical universities offering programs in engineering, management and allied fields across hundreds
-              of institutes in Uttar Pradesh. Eshan College of Engineering is an AKTU‑affiliated institution focusing on
-              engineering education with labs, projects, training and placement support.
-            </div>
-            <div class="divider"></div>
-            <h4 style="margin:0 0 8px">Beyond code</h4>
-            <p style="color:var(--muted)">Design, productivity, photography, and fitness. I enjoy collaborating with teams and shipping quality work.</p>
-          </div>
-
-          <div class="card">
-            <h4 style="margin:0 0 8px">Quick facts</h4>
-            <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:10px">
-              <div class="item" style="padding:12px; border:1px solid var(--border); border-radius:12px; background:rgba(255,255,255,.05)">
-                <div style="display:flex; gap:10px; align-items:center">
-                  <i class="fa-solid fa-location-dot" style="color:#7aa2ff"></i>
-                  <div><strong>Based in</strong><div class="muted">Agra, Uttar Pradesh</div></div>
-                </div>
-              </div>
-              <div class="item" style="padding:12px; border:1px solid var(--border); border-radius:12px; background:rgba(255,255,255,.05)">
-                <div style="display:flex; gap:10px; align-items:center">
-                  <i class="fa-solid fa-language" style="color:#6cf6e4"></i>
-                  <div><strong>Languages</strong><div class="muted">English, Hindi</div></div>
-                </div>
-              </div>
-              <div class="item" style="padding:12px; border:1px solid var(--border); border-radius:12px; background:rgba(255,255,255,.05)">
-                <div style="display:flex; gap:10px; align-items:center">
-                  <i class="fa-solid fa-laptop-code" style="color:#ff7ad9"></i>
-                  <div><strong>Focus</strong><div class="muted">Frontend • UI • JS</div></div>
-                </div>
-              </div>
-              <div class="item" style="padding:12px; border:1px solid var(--border); border-radius:12px; background:rgba(255,255,255,.05)">
-                <div style="display:flex; gap:10px; align-items:center">
-                  <i class="fa-solid fa-seedling" style="color:#17c964"></i>
-                  <div><strong>Interests</strong><div class="muted">Climate tech, AI</div></div>
-                </div>
-              </div>
-            </div>
-            <div class="divider"></div>
-            <h4 style="margin:0 0 8px">What’s next?</h4>
-            <p style="color:var(--muted)">Internships, live projects and collaborations. Let’s build something people love.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RESUME -->
-    <section id="resume">
-      <div class="wrap">
-        <div class="section-title">
-          <h3>Resume</h3>
-          <span class="tag"><i class="fa-solid fa-file"></i> Updated</span>
+        <div class="form-group">
+          <label class="form-label">Detailed Transmission</label>
+          <textarea id="form-message" class="form-control" placeholder="Write message here..." required></textarea>
         </div>
 
-        <div class="card">
-          <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap">
-            <!-- Replace href with your resume link -->
-            <a class="btn" href="https://your-resume-link.com" target="_blank" rel="noopener">
-              <i class="fa-solid fa-cloud-arrow-down"></i> View / Download Resume
-            </a>
-            <span style="color:var(--muted)">PDF preferred • Keep it to 1 page with highlights</span>
-          </div>
+        <button type="submit" class="btn btn-primary interactive-hover" style="justify-content: center;">
+          Submit Transmission <i data-lucide="send"></i>
+        </button>
+      </form>
+    </div>
+  </section>
 
-          <div class="divider"></div>
+  <!-- BACK TO TOP BUTTON -->
+  <a href="#" id="back-to-top" class="interactive-hover"><i data-lucide="arrow-up"></i></a>
 
-          <h4 style="margin:0 0 8px">Contact</h4>
-          <div class="contact">
-            <!-- Replace with your details -->
-            <div class="item">
-              <i class="fa-solid fa-envelope" style="color:#7aa2ff"></i>
-              <div>
-                <div><strong>Email</strong></div>
-                <a href="mailto:yourgmail@gmail.com" style="color:var(--text); text-decoration:none">ks7453940688@gmail.com</a>
-              </div>
-            </div>
-            <div class="item">
-              <i class="fa-solid fa-phone" style="color:#6cf6e4"></i>
-              <div>
-                <div><strong>Phone</strong></div>
-                <a href="tel:+91XXXXXXXXXX" style="color:var(--text); text-decoration:none">+91 7453940688</a>
-              </div>
-            </div>
-            <div class="item">
-              <i class="fa-solid fa-location-dot" style="color:#ff7ad9"></i>
-              <div>
-                <div><strong>Location</strong></div>
-                <div style="color:var(--muted)">Agra, Uttar Pradesh, India</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="divider"></div>
-
-          <h4 style="margin:0 0 8px">Socials</h4>
-          <div class="socials">
-            <a href="https://instagram.com/" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://facebook.com/" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://twitter.com/" target="_blank" title="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="https://www.linkedin.com/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
+  <!-- PREMIUM DYNAMIC FOOTER -->
   <footer>
-    © <span id="yr"></span> Kartik Saxena • Built with ❤️ using HTML, CSS, JS
+    <div class="footer-content">
+      <a href="#" class="footer-logo interactive-hover">Kartik Saxena</a>
+      <p class="footer-copy">&copy; <span id="current-year"></span> Kartik Saxena. All rights reserved. Crafted with AI
+        Precision.</p>
+    </div>
   </footer>
-
-  <button class="toTop" id="toTop" title="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
-
-  <!-- External JS -->
   <script src="script.js"></script>
 </body>
+
 </html>
